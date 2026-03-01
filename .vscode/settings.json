@@ -1,0 +1,6 @@
+{
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "tailwindCSS.experimental.configFile": "app/globals.css",
+  "tailwindCSS.classAttributes": ["class", "styleClass", "enter", "enterFrom", "enterTo", "leave", "leaveFrom", "leaveTo"]
+}
